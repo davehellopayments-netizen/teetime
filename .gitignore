@@ -1,0 +1,25 @@
+# OS / editor cruft
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets — never commit
+.secrets
+.env
+.env.local
+.env.*.local
+
+# Claude Code session state
+.claude/scheduled_tasks.lock
+.claude/settings.local.json
+
+# Common dependency / build output (uncomment as the stack lands)
+# node_modules/
+# .next/
+# dist/
+# build/
+# __pycache__/
+# *.pyc
+# .venv/
